@@ -1,5 +1,7 @@
 # Project status
 
+Development is shelved as of December 22, 2026. See the [restart instructions](../../README.md). The following entries describe earlier work.
+
 ## Playful companion overhaul: October 5, 2026 (released)
 
 The owner approved the Phase 1 direction, Fredoka, the onboarding questions, the artwork, deleting unused art and running migration `0008_training_profile`, and asked for a more integrated dark mode. Phase 2 rolled *Studio Pals* out to every public and member screen on branch `vishal/playful-companion-overhaul`. It adds the four-question onboarding with a generated routine and skippable tour, the guest test drive, the finish celebration, in-place demos and the back-navigation contract. Dark pages now use dusk recolours of every scene. See [the QA report](../qa/latest/PLAYFUL-OVERHAUL-QA.md) for gates, the test-edit ledger, contrast, the navigation map and screenshots.

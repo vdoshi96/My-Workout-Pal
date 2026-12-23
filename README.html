@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="source-sha256" content="35ba5bd4e68f4efa797c28e95862abcd4c290869b86d7fcbffa741f60f214218">
+  <meta name="source-sha256" content="512465946a235f0d99f6842801b41513188ea2735eb0d56f718f7a20c7ba8ee1">
   <title>My Workout Pal · My Workout Pal docs</title>
   <style>
     :root { color-scheme: light dark; --paper:#f3eee3; --ink:#0d3138; --route:#d95c42; --rule:#a7aa9a; --code:#e6e0d5; }
@@ -28,8 +28,16 @@
 <body>
   <main>
 <h1>My Workout Pal</h1>
+<p><strong>Shelved on December 22, 2026.</strong> The Studio Pals release includes onboarding, a guest trial, and workout logging. Production migration <code>0008</code> ran in October. The last development snapshot, <code>27ec704</code>, includes two subsequent dependency updates. See the <a href="docs/context/STATUS.html">release record</a>.</p>
+<h2>Resume development</h2>
+<ol>
+<li>Run <code>git clone https://github.com/vdoshi96/My-Workout-Pal.git</code> and <code>cd My-Workout-Pal</code>.</li>
+<li>Use Node.js 24 and pnpm 11.19.0. Run <code>pnpm install --frozen-lockfile</code>. Create <code>.env.local</code> from <code>.env.example</code> with development Firebase and Neon credentials. Keep secrets out of Git.</li>
+<li>Run <code>pnpm dev</code> and try the guest flow. Check sign-in and workout recovery with a test account. Run <code>pnpm verify</code> before deploying.</li>
+<li>Review <code>origin/archive/runner-auth-recovery</code> and <code>origin/archive/runner-resilience-harness</code> for earlier experiments. Compare each with <code>main</code> before reusing changes. Check the database migration history before applying any migration.</li>
+</ol>
+<h2>Overview</h2>
 <p>My Workout Pal is an equipment-aware, installable workout planner and tracker. Guests can try a disposable practice set or inspect the five-day example. Members build routines, log interruption-safe workouts, and review actual sets, reps, and progress through Today, Routine, and Progress.</p>
-<p>The application is under active implementation. See <code>docs/context/STATUS.md</code> for verified state and blockers.</p>
 <h2>Documentation</h2>
 <p>Start with <code>docs/wiki/index.md</code>. The project keeps Markdown as the canonical source and generates a same-content HTML counterpart for each maintained document.</p>
 <h2>Privacy</h2>
